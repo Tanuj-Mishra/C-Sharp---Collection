@@ -3,6 +3,7 @@ public class Code
     public static void Main(string[] args)
     {
 
+
         Console.WriteLine("-----------Excercise 1-----------");
 
         int[] numbers = {10, 20, 30, 40, 50};
@@ -30,9 +31,17 @@ public class Code
         string[] employees = { "Rahul", "Amit", "Raj", "Neha"};
         Console.WriteLine($"length at start: {employees.Length}");
 
+        Console.WriteLine("Employees before updating:");
+
+        foreach(string employee in employees)
+        {
+            Console.Write($"{employee}\t");
+        }
+
         employees[0] = "Rohan";
         employees[3] = "Priya";
 
+        Console.WriteLine("\nEmployees after updating:");
         foreach(string employee in employees)
         {
             Console.Write($"{employee}\t");
@@ -93,10 +102,6 @@ public class Code
         Console.WriteLine($"x[0]: {x[0]}");
         Console.WriteLine($"y[0]: {y[0]}");
 
-        // in first case, both variable are pointing to same array, whereas in second case both are pointing to different array in heap, therefore changes done in first case are reflected in other variable whereas in second case it is not.
-
-
-
 
 
 
@@ -114,6 +119,7 @@ public class Code
 
         Console.WriteLine($"\nIndex of 23 before sorting: {Array.IndexOf(digits, 23)}");
         Array.Sort(digits);
+        Console.WriteLine($"Index of 23 after sorting: {Array.IndexOf(digits, 23)}");
 
         Console.WriteLine($"Length: {digits.Length}");
 
@@ -131,7 +137,6 @@ public class Code
         }
 
 
-        Console.WriteLine($"\nIndex of 23 after sorting: {Array.IndexOf(digits, 23)}");
 
 
     }
