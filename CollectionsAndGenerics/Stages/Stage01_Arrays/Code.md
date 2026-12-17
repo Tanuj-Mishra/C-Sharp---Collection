@@ -1,3 +1,6 @@
+below is the code for excercises.
+
+```csharp
 public class Code
 {
     public static void Main(string[] args)
@@ -141,4 +144,4 @@ public class Code
 
     }
 }
-
+```
